@@ -135,7 +135,6 @@ Development and production tracing can be separated into dedicated LangSmith pro
 | LLM Orchestration | LangChain, LCEL |
 | Structured Outputs | Pydantic |
 | External Data Source | RxNorm REST API |
-| HTTP Requests | Requests |
 | LLM Observability | LangSmith |
 | Authentication | Clerk |
 | Styling | Tailwind CSS |
