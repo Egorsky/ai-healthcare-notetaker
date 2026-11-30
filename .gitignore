@@ -1,0 +1,69 @@
+# Dependencies
+/node_modules/
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Testing
+/coverage/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Next.js
+/.next/
+/out/
+
+# Production
+/build/
+/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Environment variables and secrets
+.env
+.env.*
+.env.local
+!.env.example
+*.pem
+*.key
+
+# Clerk
+.clerk/
+
+# Vercel
+.vercel/
+
+# Debug and log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDEs
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vercel
+.env*

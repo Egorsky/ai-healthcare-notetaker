@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+openai
+fastapi-clerk-auth
+pydantic
+langchain
+langchain-openai
+requests
+langsmith
+truststore==0.10.5; sys_platform == "win32"
