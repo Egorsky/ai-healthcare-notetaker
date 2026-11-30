@@ -236,13 +236,27 @@ vercel dev
 Open the application in your browser using the local URL displayed in the terminal.
 
 
-## Disclaimer
+## Medical Disclaimer
 
-ChartVellum is an experimental AI engineering project developed for educational and demonstration purposes.
+This application (repositorium) is an experimental AI engineering project developed
+exclusively for educational, research, and demonstration purposes.
 
-It is not a certified medical device and is not intended to provide medical advice, diagnose medical conditions, recommend medications, or replace professional clinical judgment.
+The application is not a certified medical device and is not
+intended for clinical decision-making, diagnosis, treatment,
+prescription, or medication recommendations.
 
-All generated clinical documentation must be reviewed by a qualified healthcare professional before any clinical use.
+AI-generated content may contain inaccuracies, omissions,
+or hallucinations. Medication reference information retrieved
+from external sources should not be interpreted as medical advice.
+
+The application must not be relied upon as a substitute for
+professional medical judgment.
+
+Only synthetic or appropriately anonymized clinical data
+should be used with this application.
+
+The software is provided "as is", without warranties of any kind,
+as described in the accompanying MIT License.
 
 ## Credits
 
